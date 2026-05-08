@@ -1,0 +1,8 @@
+mistralai
+pymongo[srv]
+sentence-transformers
+numpy
+streamlit
+pypdf
+certifi
+python-dotenv
